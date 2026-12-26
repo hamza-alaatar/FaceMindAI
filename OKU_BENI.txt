@@ -1,0 +1,10 @@
+﻿FACEMIND AI v1.0 | PRESENTATION EDITION
+
+1. Eski uygulamayı kapatın. ZIP içindeki dosyaları ve assets klasörünü mevcut FaceMindAI klasörüne çıkarın. Eski sürümleri, models, core, database ve .venv klasörlerini silmeyin.
+2. FaceMind_v10_Baslat.bat dosyasına çift tıklayın. Mevcut database/faces.db kullanılır.
+3. EXE gerekiyorsa FaceMind_EXE_Olustur.bat dosyasına çift tıklayın. İnternet bağlantısı PyInstaller yüklemesi için gerekebilir. EXE derlemesi Windows üzerinde yapılır; bu pakette önceden derlenmiş EXE bulunmaz.
+4. EXE hazır olduğunda FaceMind_EXE_Baslat.bat mevcut proje veritabanıyla çalıştırır. Kaynak ve EXE uygulamalarını aynı anda açmayın.
+5. Bağımsız dağıtım için release_v10/FaceMindAI klasörünün tamamı gereklidir. FaceMindAI.exe tek başına taşınamaz. Klasörün içindeki EXE doğrudan çalıştırıldığında kendi database klasörünü kullanır; ilk çalıştırmada kayıtlar boş olur. Kişilerin biyometrik verileri dağıtıma dahil edilmemiştir. Bağımsız EXE'de yeni kayıt yaptıysanız o veritabanını paylaşmayın.
+6. Önceki paketleme klasörü varsa yeniden derleme onu otomatik silmez; klasörü yeniden adlandırın.
+
+Sınırlamalar: Kaynak sürümdeki tanıma motoru korunmuştur. Dikey baş yönü yaklaşık ölçülür ve elle onaylanabilir. 3 metre tanıma ve 24 örnekli kayıt doğrulanmamıştır. Canlılık kontrolü ve şifreli veritabanı yoktur. Windows GUI ve EXE oluşturma testi kullanıcı bilgisayarında yapılmalıdır.
