@@ -14,7 +14,7 @@ if exist "release_v10\FaceMindAI" (
 )
 "%PY%" -m pip install pyinstaller
 if errorlevel 1 goto fail
-"%PY%" -m PyInstaller --noconfirm --clean --onedir --windowed --name FaceMindAI --icon "assets\facemind.ico" --add-data "assets;assets" --distpath "release_v10" --workpath "build_v10" --specpath "build_v10" "facemind_v10.py"
+"%PY%" -m PyInstaller --noconfirm --clean --onedir --windowed --name FaceMindAI --icon "assets\facemind.ico" --add-data "assets;assets" --distpath "release_v10" --workpath "build_v10" --specpath "." "facemind_v10.py"
 if errorlevel 1 goto fail
 if not exist "release_v10\FaceMindAI\FaceMindAI.exe" goto fail
 mkdir "release_v10\FaceMindAI\models" 2>nul
